@@ -1,0 +1,10 @@
+
+# Compiled files
+*.exe
+*.o
+
+# Test checker
+checker.c
+
+# Generated test results
+runs/
